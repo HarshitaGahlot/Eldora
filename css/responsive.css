@@ -1,0 +1,394 @@
+
+/* =====================================
+   ELDORA — RESPONSIVE STYLES
+===================================== */
+
+
+/* =====================================
+   LARGE LAPTOPS
+===================================== */
+
+@media (max-width: 1200px) {
+
+    #app {
+        padding: 25px 5%;
+    }
+
+    .welcome-section {
+        gap: 40px;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(40px, 4.5vw, 55px);
+    }
+
+    .welcome-image {
+        min-height: 450px;
+    }
+
+    .feature {
+        padding: 10px 12px;
+    }
+
+}
+
+
+/* =====================================
+   TABLETS AND SMALL LAPTOPS
+===================================== */
+
+@media (max-width: 900px) {
+
+    #app {
+        padding: 22px 5%;
+    }
+
+    .welcome-section {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 28px;
+        padding: 55px 0 65px;
+    }
+
+    .welcome-content h1 {
+        font-size: 42px;
+    }
+
+    .welcome-description {
+        font-size: 15px;
+    }
+
+    .welcome-image {
+        min-height: 390px;
+    }
+
+    .image-caption {
+        left: 22px;
+        bottom: 25px;
+    }
+
+    .image-caption p {
+        font-size: 24px;
+    }
+
+    .welcome-features {
+        gap: 8px;
+    }
+
+    .feature {
+        padding: 9px 11px;
+    }
+
+    .feature p {
+        font-size: 11px;
+    }
+
+}
+
+
+/* =====================================
+   TABLET PORTRAIT
+===================================== */
+
+@media (max-width: 700px) {
+
+    #app {
+        padding: 20px 5%;
+    }
+
+    .topbar {
+        padding-bottom: 18px;
+    }
+
+    .welcome-section {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 50px 0 60px;
+    }
+
+    .welcome-content {
+        gap: 19px;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(40px, 8vw, 52px);
+    }
+
+    .welcome-description {
+        max-width: 550px;
+        font-size: 16px;
+    }
+
+    .welcome-image {
+        width: 100%;
+        min-height: 400px;
+        max-height: 470px;
+    }
+
+    .welcome-image img {
+        min-height: 0;
+    }
+
+    .login-section {
+        padding: 55px 0 65px;
+    }
+
+    .login-grid {
+        gap: 18px;
+    }
+
+    .login-card {
+        padding: 25px;
+        min-height: 310px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE PHONES
+===================================== */
+
+@media (max-width: 520px) {
+
+    #app {
+        padding: 17px 5%;
+    }
+
+    /* Header */
+
+    .topbar {
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 0;
+    }
+
+    .brand {
+        font-size: 25px;
+        gap: 8px;
+    }
+
+    .brand-icon {
+        width: 33px;
+        height: 33px;
+        font-size: 19px;
+    }
+
+    .language-container {
+        gap: 5px;
+    }
+
+    .language-label {
+        display: none;
+    }
+
+    #languageSelector {
+        max-width: 135px;
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+
+    /* Hero */
+
+    .welcome-section {
+        padding: 40px 0 50px;
+        gap: 28px;
+    }
+
+    .welcome-content {
+        gap: 17px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(35px, 9vw, 43px);
+        line-height: 1.2;
+    }
+
+    .welcome-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    /* Feature pills */
+
+    .welcome-features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .feature {
+        padding: 9px 11px;
+        gap: 6px;
+    }
+
+    .feature-icon {
+        font-size: 16px;
+    }
+
+    .feature p {
+        font-size: 10px;
+    }
+
+    .explore-link {
+        font-size: 13px;
+    }
+
+
+    /* Image */
+
+    .welcome-image {
+        min-height: 310px;
+        max-height: 380px;
+        border-radius: 22px;
+    }
+
+    .welcome-image img {
+        min-height: 0;
+        object-position: center;
+    }
+
+    .image-caption {
+        left: 20px;
+        right: 20px;
+        bottom: 22px;
+    }
+
+    .caption-small {
+        font-size: 9px;
+    }
+
+    .image-caption p {
+        font-size: 23px;
+    }
+
+    .image-decoration {
+        width: 39px;
+        height: 39px;
+        top: 17px;
+        right: 17px;
+        font-size: 21px;
+    }
+
+
+    /* Login section */
+
+    .login-section {
+        padding: 45px 0 50px;
+    }
+
+    .section-heading {
+        margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .section-heading > p:last-child {
+        font-size: 13px;
+    }
+
+    .login-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .login-card {
+        min-height: 0;
+        padding: 25px;
+        border-radius: 20px;
+    }
+
+    .login-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+        margin-bottom: 17px;
+    }
+
+    .login-card h3 {
+        font-size: 24px;
+    }
+
+    .login-card > p:not(.card-label) {
+        font-size: 13px;
+    }
+
+
+    /* Closing section */
+
+    .closing-section {
+        margin: 10px auto 40px;
+        padding: 0 8px;
+    }
+
+    .closing-section p {
+        font-size: 19px;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        padding: 22px 0;
+        font-size: 12px;
+    }
+
+
+    /* Login popup */
+
+    .login-modal {
+        padding: 35px 23px;
+        border-radius: 22px;
+    }
+
+    .login-modal h2 {
+        font-size: 27px;
+    }
+
+    .login-modal input {
+        padding: 13px;
+    }
+
+}
+
+
+/* =====================================
+   VERY SMALL PHONES
+===================================== */
+
+@media (max-width: 360px) {
+
+    .brand {
+        font-size: 22px;
+    }
+
+    #languageSelector {
+        max-width: 115px;
+        font-size: 11px;
+    }
+
+    .welcome-content h1 {
+        font-size: 33px;
+    }
+
+    .feature {
+        padding: 8px;
+    }
+
+    .feature p {
+        font-size: 9px;
+    }
+
+}

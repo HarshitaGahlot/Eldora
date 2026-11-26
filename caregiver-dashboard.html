@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#F8F1E9">
+
+    <title>Eldora | Caregiver Dashboard</title>
+
+    <link rel="stylesheet" href="css/caregiver.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+        <div class="logo">Eldora</div>
+        <button id="logoutButton">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+
+        <section class="welcome-section">
+            <p class="eyebrow">CAREGIVER SPACE</p>
+            <h1>Welcome to Eldora</h1>
+            <p>
+                Stay connected with your loved ones
+                and support their everyday journey.
+            </p>
+        </section>
+
+        <section class="patients-section">
+
+            <h2>Connected Patients</h2>
+
+            <p>View the patients connected to your account.</p>
+
+            <div id="patientList">
+                <p>Loading patients...</p>
+            </div>
+
+        </section>
+
+        <!-- PATIENT DETAILS SECTION -->
+
+        <section id="patientDetailsSection" class="patient-details-section" hidden>
+
+            <button id="backToPatients">← Back to patients</button>
+
+            <h2>Patient Details</h2>
+
+            <div id="patientDetails">
+                <!-- Patient details will appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/caregiver.js"></script>
+
+</body>
+
+</html>

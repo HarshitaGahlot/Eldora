@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#F8F1E9">
+    <meta name="description" content="Eldora - Care that connects. Support that empowers.">
+
+    <title>Eldora | A Caring Companion</title>
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <div id="app">
+
+        <!-- HEADER -->
+        <header class="topbar">
+
+            <a href="#" class="brand" aria-label="Eldora home">
+                <span class="brand-icon">♡</span>
+                <span>Eldora</span>
+            </a>
+
+            <div class="language-container">
+                <span class="language-label">Language</span>
+
+                <select id="languageSelector" aria-label="Select language">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                    <option value="hrx">Haryanvi</option>
+                    <option value="ta">தமிழ்</option>
+                    <option value="te">తెలుగు</option>
+                    <option value="kn">ಕನ್ನಡ</option>
+                    <option value="bn">বাংলা</option>
+                    <option value="as">অসমীয়া</option>
+                    <option value="mni">Manipuri</option>
+                    <option value="gu">ગુજરાતી</option>
+                    <option value="mr">मराठी</option>
+                    <option value="pa">ਪੰਜਾਬੀ</option>
+                </select>
+            </div>
+
+        </header>
+
+
+        <main>
+
+            <!-- HERO SECTION -->
+            <section class="welcome-section">
+
+                <div class="welcome-content">
+
+                    <p class="eyebrow">
+                        A LITTLE CARE, A LOT OF LOVE
+                    </p>
+
+                    <h1>
+                        Care that connects.
+                        <span>Support that empowers.</span>
+                    </h1>
+
+                    <p class="welcome-description">
+                        A gentle companion for everyday life.
+                        Helping you stay connected, remember special
+                        moments and feel supported every day.
+                    </p>
+
+                    <div class="welcome-features">
+
+                        <div class="feature">
+                            <span class="feature-icon">♡</span>
+                            <p>Emotional support</p>
+                        </div>
+
+                        <div class="feature">
+                            <span class="feature-icon">⌂</span>
+                            <p>Family connection</p>
+                        </div>
+
+                        <div class="feature">
+                            <span class="feature-icon">✿</span>
+                            <p>Daily wellbeing</p>
+                        </div>
+
+                    </div>
+
+                    <a href="#loginSection" class="explore-link">
+                        Explore Eldora <span>↓</span>
+                    </a>
+
+                </div>
+
+
+                <!-- HERO IMAGE -->
+                <div class="welcome-image">
+
+                    <img
+                        src="assets/images/elderly-welcome.jpg"
+                        alt="An elderly person enjoying a peaceful moment"
+                        onerror="this.style.display='none'; this.parentElement.classList.add('image-missing');"
+                    >
+
+                    <div class="image-caption">
+                        <span class="caption-small">THE ELDORA PROMISE</span>
+                        <p>Every moment matters.</p>
+                    </div>
+
+                    <div class="image-decoration">
+                        ♡
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- LOGIN SECTION -->
+            <section class="login-section" id="loginSection">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+
+                    <h2>How would you like to use Eldora?</h2>
+
+                    <p>
+                        A little support goes a long way.
+                        Choose the experience that is right for you.
+                    </p>
+
+                </div>
+
+
+                <div class="login-grid">
+
+                    <!-- PATIENT CARD -->
+                    <article class="login-card patient-card">
+
+                        <div class="login-icon">♡</div>
+
+                        <p class="card-label">FOR YOU</p>
+
+                        <h3>I'm a Patient</h3>
+
+                        <p>
+                            Discover a friendly space for daily activities,
+                            cherished memories, reminders and companionship.
+                        </p>
+
+                        <button class="primary-button" id="patientButton">
+                            Continue as Patient <span>→</span>
+                        </button>
+
+                    </article>
+
+
+                    <!-- CAREGIVER CARD -->
+                    <article class="login-card caregiver-card">
+
+                        <div class="login-icon">⌂</div>
+
+                        <p class="card-label">FOR YOUR LOVED ONES</p>
+
+                        <h3>I'm a Caregiver</h3>
+
+                        <p>
+                            Stay connected, organise daily reminders
+                            and support someone who matters to you.
+                        </p>
+
+                        <button class="primary-button" id="caregiverButton">
+                            Continue as Caregiver <span>→</span>
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- CLOSING MESSAGE -->
+            <section class="closing-section">
+
+                <span class="closing-icon">♡</span>
+
+                <p>
+                    Because care is not just about remembering.
+                    It's about making every moment meaningful.
+                </p>
+
+            </section>
+
+        </main>
+
+
+        <!-- LOGIN POPUP -->
+        <div class="login-overlay" id="loginOverlay" hidden>
+
+            <div class="login-modal"
+                 role="dialog"
+                 aria-modal="true"
+                 aria-labelledby="loginTitle">
+
+                <button class="close-button"
+                        id="closeLogin"
+                        aria-label="Close login">
+                    ×
+                </button>
+
+                <p class="eyebrow" id="loginType">
+                    WELCOME TO ELDORA
+                </p>
+
+                <h2 id="loginTitle">
+                    Welcome back!
+                </h2>
+
+                <p id="loginDescription">
+                    Please enter your details to continue.
+                </p>
+
+
+                <!-- AUTHENTICATION FORM -->
+                <form id="loginForm">
+
+                    <!-- FULL NAME: SIGNUP ONLY -->
+                    <div id="nameField" hidden>
+
+                        <label for="fullName">Full name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                        >
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <label for="email">Email address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+
+                    <!-- PASSWORD -->
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        minlength="8"
+                        required
+                    >
+
+
+                    <!-- SUBMIT -->
+                    <button type="submit"
+                            class="primary-button"
+                            id="authSubmit">
+                        Login
+                    </button>
+
+                </form>
+
+
+                <!-- AUTHENTICATION MESSAGE -->
+                <p id="authMessage" role="status" aria-live="polite"></p>
+
+
+                <!-- INFORMATION -->
+                <p class="login-note">
+                    Your information is securely managed through Supabase.
+                </p>
+
+
+                <!-- LOGIN / SIGNUP SWITCH -->
+                <p class="auth-switch">
+
+                    New to Eldora?
+
+                    <button type="button" id="toggleAuth">
+                        Create an account
+                    </button>
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>Made with care ♡</p>
+
+            <p>Eldora — Every moment matters.</p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- APPLICATION JAVASCRIPT -->
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

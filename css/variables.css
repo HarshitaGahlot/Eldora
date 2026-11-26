@@ -1,0 +1,40 @@
+
+:root {
+    /* Main colours */
+    --cream: #F8F1E9;
+    --cream-dark: #F0E4D8;
+    --peach: #F6DDCD;
+    --peach-light: #FCEEE4;
+
+    /* Green palette */
+    --green: #315F4C;
+    --green-dark: #244B3B;
+    --green-light: #E7F0E8;
+
+    /* Text */
+    --text-dark: #28352F;
+    --text-medium: #68736C;
+    --text-light: #929991;
+
+    /* Cards and borders */
+    --white: #FFFFFF;
+    --border: #E9DED3;
+
+    /* Status colours */
+    --orange: #D98D55;
+    --red: #C96F65;
+    --yellow: #E8BE72;
+
+    /* Typography */
+    --font-main: 'Nunito Sans', sans-serif;
+    --font-heading: 'Georgia', serif;
+
+    /* Rounded corners */
+    --radius-small: 12px;
+    --radius-medium: 20px;
+    --radius-large: 28px;
+    --radius-pill: 50px;
+
+    /* Shadows */
+    --shadow-soft: 0 8px 30px rgba(72, 55, 39, 0.07);
+}

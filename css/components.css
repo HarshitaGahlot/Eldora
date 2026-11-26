@@ -1,0 +1,402 @@
+
+/* =====================================
+   ELDORA — COMPONENT STYLES
+===================================== */
+
+
+/* =====================================
+   PATIENT & CAREGIVER CARDS
+===================================== */
+
+.login-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    text-align: left;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    padding: 35px;
+
+    min-height: 330px;
+
+    box-shadow: var(--shadow-soft);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 35px rgba(72, 55, 39, 0.11);
+    border-color: var(--green);
+}
+
+
+/* Card icon */
+
+.login-icon {
+    display: grid;
+    place-items: center;
+
+    width: 58px;
+    height: 58px;
+
+    background: var(--green-light);
+    color: var(--green);
+
+    border-radius: 18px;
+
+    font-size: 30px;
+
+    margin-bottom: 22px;
+}
+
+
+/* Card label */
+
+.card-label {
+    color: var(--orange) !important;
+
+    font-size: 10px !important;
+    font-weight: 800;
+
+    letter-spacing: 1.7px;
+
+    margin-bottom: 9px !important;
+}
+
+
+/* Card heading */
+
+.login-card h3 {
+    color: var(--green-dark);
+
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-weight: 500;
+
+    margin-bottom: 12px;
+}
+
+
+/* Card description */
+
+.login-card > p:not(.card-label) {
+    color: var(--text-medium);
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+    max-width: 360px;
+}
+
+
+/* =====================================
+   PRIMARY BUTTON
+===================================== */
+
+.primary-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: 100%;
+
+    background: var(--green);
+    color: var(--white);
+
+    border: 1px solid var(--green);
+    border-radius: var(--radius-pill);
+
+    padding: 15px 22px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+    margin-top: auto;
+}
+
+.primary-button:hover {
+    background: var(--green-dark);
+    border-color: var(--green-dark);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 16px rgba(49, 95, 76, 0.18);
+}
+
+.primary-button:active {
+    transform: translateY(0);
+}
+
+.primary-button span {
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.primary-button:hover span {
+    transform: translateX(4px);
+}
+
+
+/* =====================================
+   LOGIN OVERLAY
+===================================== */
+
+.login-overlay {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(30, 45, 36, 0.58);
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    z-index: 1000;
+}
+
+.login-overlay[hidden] {
+    display: none;
+}
+
+
+/* =====================================
+   LOGIN MODAL
+===================================== */
+
+.login-modal {
+    position: relative;
+
+    width: 100%;
+    max-width: 440px;
+
+    background: var(--cream);
+
+    border: 1px solid var(--border);
+    border-radius: 26px;
+
+    padding: 42px;
+
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.15);
+
+    animation: modalAppear 0.25s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* Modal heading */
+
+.login-modal .eyebrow {
+    margin-bottom: 12px;
+}
+
+.login-modal h2 {
+    color: var(--green-dark);
+
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 500;
+
+    margin-bottom: 10px;
+}
+
+#loginDescription {
+    color: var(--text-medium);
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   LOGIN FORM
+===================================== */
+
+.login-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+
+    margin-top: 28px;
+}
+
+.login-modal label {
+    color: var(--text-dark);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    margin-top: 7px;
+}
+
+.login-modal input {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-small);
+
+    color: var(--text-dark);
+    font-size: 14px;
+
+    outline: none;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.login-modal input:focus {
+    border-color: var(--green);
+
+    box-shadow: 0 0 0 3px rgba(49, 95, 76, 0.10);
+}
+
+.login-modal form .primary-button {
+    margin-top: 16px;
+}
+
+
+/* =====================================
+   CLOSE BUTTON
+===================================== */
+
+.close-button {
+    position: absolute;
+
+    top: 16px;
+    right: 19px;
+
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+
+    color: var(--text-medium);
+
+    font-size: 28px;
+    line-height: 1;
+
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.close-button:hover {
+    background: var(--green-light);
+    color: var(--green-dark);
+}
+
+
+/* =====================================
+   LOGIN NOTE
+===================================== */
+
+.login-note {
+    color: var(--text-light);
+
+    font-size: 11px;
+    line-height: 1.6;
+
+    text-align: center;
+
+    margin-top: 22px;
+}
+
+
+/* =====================================
+   TOAST NOTIFICATION
+===================================== */
+
+.toast {
+    position: fixed;
+
+    bottom: 25px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: var(--green-dark);
+    color: var(--white);
+
+    padding: 14px 22px;
+
+    border-radius: var(--radius-pill);
+
+    box-shadow: var(--shadow-soft);
+
+    z-index: 1100;
+
+    font-size: 14px;
+    text-align: center;
+
+    max-width: calc(100% - 32px);
+}
+
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+.login-card:focus-within {
+    border-color: var(--green);
+}
+
+.login-card button:focus-visible,
+.login-modal button:focus-visible,
+.login-modal input:focus-visible,
+#languageSelector:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

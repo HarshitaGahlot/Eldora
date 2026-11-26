@@ -1,0 +1,680 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8F1E9">
+    <meta name="description" content="Eldora Patient Dashboard">
+
+    <title>My Home | Eldora</title>
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/patient.css">
+</head>
+
+<body class="patient-dashboard">
+
+<header class="patient-header">
+    <a href="index.html" class="patient-logo">Eldora<span>.</span></a>
+
+    <div class="patient-header-actions">
+        <span id="currentDate"></span>
+        <button id="logoutButton" class="logout-button" type="button">
+            Log out
+        </button>
+    </div>
+</header>
+
+<main class="patient-main">
+
+    <!-- DASHBOARD -->
+    <div id="dashboardHome">
+
+        <section class="patient-welcome">
+            <div class="welcome-content">
+                <p class="section-eyebrow">YOUR PERSONAL SPACE</p>
+
+                <h1 class="welcome-title">
+                    <span id="greeting">Welcome</span>,
+                    <span id="patientName">Friend</span>.
+                </h1>
+
+                <p class="welcome-description">
+                    We're happy you're here.
+                    Let's make today a lovely day.
+                </p>
+            </div>
+
+            <div class="welcome-decoration">
+                <span>🌿</span>
+            </div>
+        </section>
+
+        <!-- DAILY MESSAGE -->
+        <section class="daily-message">
+            <div class="daily-message-icon">☀️</div>
+            <div>
+                <h2>A little reminder</h2>
+                <p id="dailyMessage">
+                    Every day is a new opportunity for a little joy.
+                </p>
+            </div>
+        </section>
+
+        <!-- FEATURE CARDS -->
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">EXPLORE ELDORA</p>
+                    <h2>What would you like to do?</h2>
+                </div>
+            </div>
+
+            <div class="patient-feature-grid">
+
+                <article class="patient-feature-card companion-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>Talk to Eldora</h3>
+                    <p>Have a friendly conversation. We're here to listen.</p>
+                    <button type="button" class="feature-button"
+                        data-feature="companion">
+                        Start a conversation →
+                    </button>
+                </article>
+
+                <article class="patient-feature-card games-card">
+                    <div class="feature-icon">🧩</div>
+                    <h3>Memory Games</h3>
+                    <p>Enjoy little games and fun activities every day.</p>
+                    <button type="button" class="feature-button"
+                        data-feature="games">
+                        Play games →
+                    </button>
+                </article>
+
+                <article class="patient-feature-card routine-card">
+                    <div class="feature-icon">🌷</div>
+                    <h3>My Daily Routine</h3>
+                    <p>See your daily activities and things to remember.</p>
+                    <button type="button" class="feature-button"
+                        data-feature="routine">
+                        View my day →
+                    </button>
+                </article>
+
+                <article class="patient-feature-card reminders-card">
+                    <div class="feature-icon">🔔</div>
+                    <h3>My Reminders</h3>
+                    <p>Keep track of important reminders throughout the day.</p>
+                    <a href="#remindersSection" class="feature-button">
+                        View reminders →
+                    </a>
+                </article>
+
+                <article class="patient-feature-card journal-card">
+                    <div class="feature-icon">📖</div>
+                    <h3>My Journal</h3>
+                    <p>Save your thoughts, experiences and memories.</p>
+                    <button type="button" class="feature-button"
+                        data-feature="journal">
+                        Open journal →
+                    </button>
+                </article>
+
+                <article class="patient-feature-card family-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>My Family Circle</h3>
+                    <p>Stay connected with the people you love.</p>
+                    <button type="button" class="feature-button"
+                        data-feature="family">
+                        Meet my family →
+                    </button>
+                </article>
+
+                <!-- NEW SKINCARE CARD -->
+                <article class="patient-feature-card skincare-card">
+                    <div class="feature-icon">🧴</div>
+                    <h3>Skincare & Self-Care</h3>
+                    <p>Enjoy a gentle daily routine and take a little time for yourself.</p>
+                    <button type="button" class="feature-button"
+                        data-feature="skincare">
+                        Explore self-care →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- REMINDERS -->
+        <section class="reminders-section" id="remindersSection">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">YOUR DAILY PLANNER</p>
+                    <h2>My Reminders</h2>
+                    <p>Little things to remember throughout your day.</p>
+                </div>
+            </div>
+
+            <div class="reminder-form-card">
+                <h3>Add a new reminder</h3>
+
+                <form id="reminderForm">
+
+                    <div class="reminder-input-group">
+                        <label for="reminderTitle">
+                            What would you like to remember?
+                        </label>
+                        <input type="text" id="reminderTitle"
+                            placeholder="e.g. Morning walk"
+                            maxlength="100" required>
+                    </div>
+
+                    <div class="reminder-input-group">
+                        <label for="reminderDescription">Description</label>
+                        <textarea id="reminderDescription"
+                            placeholder="Add a few details (optional)"
+                            rows="3"></textarea>
+                    </div>
+
+                    <div class="reminder-input-group">
+                        <label for="reminderTime">Date and time</label>
+                        <input type="datetime-local" id="reminderTime" required>
+                    </div>
+
+                    <button type="submit" class="primary-button"
+                        id="addReminderButton">
+                        + Add Reminder
+                    </button>
+
+                    <p id="reminderMessage" role="status"
+                        aria-live="polite"></p>
+                </form>
+            </div>
+
+            <div class="reminder-list-card">
+                <h3>My Upcoming Reminders</h3>
+                <div id="reminderList">
+                    <p>Loading your reminders...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAMILY CIRCLE -->
+        <section class="caregiver-connection-section" id="familySection">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-eyebrow">STAY CONNECTED</p>
+                    <h2>My Family Circle</h2>
+                    <p>Connect with someone who helps care for you.</p>
+                </div>
+            </div>
+
+            <div class="caregiver-connection-card">
+                <h3>Connect with your caregiver</h3>
+
+                <p>
+                    Enter your caregiver's account ID to connect
+                    with them on Eldora.
+                </p>
+
+                <form id="caregiverConnectionForm">
+
+                    <div class="reminder-input-group">
+                        <label for="caregiverId">Caregiver ID</label>
+                        <input type="text" id="caregiverId"
+                            placeholder="Enter caregiver's ID" required>
+                    </div>
+
+                    <button type="submit" class="primary-button"
+                        id="connectCaregiverButton">
+                        Connect Caregiver
+                    </button>
+
+                    <p id="caregiverConnectionMessage"
+                        role="status" aria-live="polite"></p>
+                </form>
+
+                <div id="caregiverConnectionStatus">
+                    <p>Checking connection status...</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="patient-footer-message">
+            <span>🌼</span>
+            <p>
+                You are important. You are valued.
+                And every little moment matters.
+            </p>
+        </section>
+
+    </div>
+
+    <!-- TALK TO ELDORA -->
+    <section class="eldora-chat-section" id="companionSection" hidden>
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">YOUR FRIENDLY COMPANION</p>
+                <h2>Talk to Eldora 💬</h2>
+                <p>A friendly space for conversations, stories and smiles.</p>
+            </div>
+        </div>
+
+        <div class="eldora-chat-card">
+
+            <div class="eldora-chat-header">
+                <div class="feature-icon">🌷</div>
+                <div>
+                    <h3>Eldora</h3>
+                    <p>Your friendly digital companion</p>
+                </div>
+                <span class="chat-status">● Ready to chat</span>
+            </div>
+
+            <div id="chatMessages" class="chat-messages"
+                aria-live="polite" aria-label="Conversation with Eldora">
+
+                <div class="chat-bubble eldora-bubble">
+                    <strong>Eldora</strong>
+                    <p>Hello! It's lovely to talk with you today.
+                        How are you feeling?</p>
+                </div>
+
+            </div>
+
+            <div class="chat-suggestions">
+                <p>What would you like to talk about?</p>
+
+                <div class="chat-suggestion-buttons">
+
+                    <button type="button" class="chat-suggestion"
+                        data-message="Tell me something cheerful.">
+                        ☀️ Something cheerful
+                    </button>
+
+                    <button type="button" class="chat-suggestion"
+                        data-message="Tell me a fun story.">
+                        📖 A fun story
+                    </button>
+
+                    <button type="button" class="chat-suggestion"
+                        data-message="Let's talk about hobbies.">
+                        🌷 My hobbies
+                    </button>
+
+                    <button type="button" class="chat-suggestion"
+                        data-message="I would like to talk about my day.">
+                        💛 My day
+                    </button>
+
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-input-form">
+
+                <input type="text" id="chatInput"
+                    placeholder="Write something to Eldora..."
+                    maxlength="500" autocomplete="off" required>
+
+                <button type="submit" id="sendChatButton"
+                    class="primary-button">
+                    Send
+                </button>
+            </form>
+
+            <div class="chat-voice-controls">
+
+                <button type="button" id="startVoiceButton"
+                    class="voice-button">
+                    🎤 Speak to Eldora
+                </button>
+
+                <button type="button" id="stopSpeechButton"
+                    class="voice-button">
+                    🔇 Stop speaking
+                </button>
+
+                <p id="voiceMessage" role="status" aria-live="polite">
+                    You can type or use your microphone.
+                </p>
+            </div>
+
+        </div>
+
+        <button type="button" class="primary-button back-dashboard-button">
+            ← Back to Dashboard
+        </button>
+
+    </section>
+
+    <!-- MEMORY GAMES -->
+    <section class="memory-games-section" id="gamesSection" hidden>
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">A LITTLE FUN EVERY DAY</p>
+                <h2>Memory Games 🧩</h2>
+                <p>Take your time. Enjoy each activity at your own pace.</p>
+            </div>
+        </div>
+
+        <!-- GAME MENU -->
+        <div id="gamesMenu" class="memory-games-grid">
+
+            <article class="memory-game-card">
+                <div class="game-icon">🃏</div>
+                <h3>Match the Pairs</h3>
+                <p>Find two cards with the same picture.</p>
+                <button type="button" class="primary-button"
+                    data-game="pairs">
+                    Play Game →
+                </button>
+            </article>
+
+            <article class="memory-game-card">
+                <div class="game-icon">🔢</div>
+                <h3>Remember the Sequence</h3>
+                <p>Watch the numbers and remember their order.</p>
+                <button type="button" class="primary-button"
+                    data-game="sequence">
+                    Play Game →
+                </button>
+            </article>
+
+            <article class="memory-game-card">
+                <div class="game-icon">🍎</div>
+                <h3>Everyday Objects</h3>
+                <p>Look at familiar objects and answer simple questions.</p>
+                <button type="button" class="primary-button"
+                    data-game="objects">
+                    Play Game →
+                </button>
+            </article>
+
+        </div>
+
+        <!-- MATCH THE PAIRS -->
+        <div id="pairsGame" class="individual-memory-game" hidden>
+
+            <h3>🃏 Match the Pairs</h3>
+            <p>Find the two matching pictures.</p>
+
+            <div id="pairsGrid" class="pairs-grid"></div>
+
+            <p id="pairsMessage" role="status" aria-live="polite">
+                Find your first matching pair!
+            </p>
+
+            <p id="pairsScore">Matches: 0 / 6</p>
+
+            <button type="button" id="restartPairsButton"
+                class="primary-button">
+                ↻ Play Again
+            </button>
+
+            <button type="button" class="secondary-button back-games-button">
+                Back to Games
+            </button>
+        </div>
+
+        <!-- SEQUENCE GAME -->
+        <div id="sequenceGame" class="individual-memory-game" hidden>
+
+            <h3>🔢 Remember the Sequence</h3>
+            <p>Watch the numbers carefully and remember their order.</p>
+
+            <div id="sequenceDisplay" class="sequence-display">
+                Ready?
+            </div>
+
+            <p id="sequenceMessage" role="status" aria-live="polite">
+                Press Start when you are ready.
+            </p>
+
+            <button type="button" id="startSequenceButton"
+                class="primary-button">
+                Start Game
+            </button>
+
+            <div id="sequenceAnswerArea" hidden>
+                <label for="sequenceInput">
+                    Enter the numbers in the correct order:
+                </label>
+
+                <input type="text" id="sequenceInput"
+                    placeholder="e.g. 2 5 8">
+
+                <button type="button" id="checkSequenceButton"
+                    class="primary-button">
+                    Check Answer
+                </button>
+            </div>
+
+            <p id="sequenceScore"></p>
+
+            <button type="button" class="secondary-button back-games-button">
+                Back to Games
+            </button>
+        </div>
+
+        <!-- OBJECT QUIZ -->
+        <div id="objectsGame" class="individual-memory-game" hidden>
+
+            <h3>🍎 Everyday Objects</h3>
+            <p>Look at the picture and choose the correct answer.</p>
+
+            <div id="objectQuestion" class="object-question">
+                <div id="objectEmoji" class="object-emoji">🍎</div>
+                <h3 id="objectPrompt">What is this object?</h3>
+            </div>
+
+            <div id="objectOptions" class="object-options"></div>
+
+            <p id="objectMessage" role="status" aria-live="polite">
+                Choose your answer.
+            </p>
+
+            <p id="objectScore">Question 1</p>
+
+            <button type="button" id="nextObjectButton"
+                class="primary-button" hidden>
+                Next Question →
+            </button>
+
+            <button type="button" class="secondary-button back-games-button">
+                Back to Games
+            </button>
+        </div>
+
+        <button type="button" class="primary-button back-dashboard-button">
+            ← Back to Dashboard
+        </button>
+
+    </section>
+
+    <!-- ROUTINE -->
+    <section id="routineSection" hidden>
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">YOUR DAILY PLANNER</p>
+                <h2>My Daily Routine 🌷</h2>
+                <p>Your daily activities and reminders will appear here.</p>
+            </div>
+        </div>
+
+        <a href="#remindersSection" class="primary-button">
+            View My Reminders
+        </a>
+
+        <button type="button" class="primary-button back-dashboard-button">
+            ← Back to Dashboard
+        </button>
+
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="journal-section" id="journalSection" hidden>
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">YOUR PERSONAL SPACE</p>
+                <h2>My Journal</h2>
+                <p>Your thoughts and memories matter.</p>
+            </div>
+        </div>
+
+        <div class="journal-form-card">
+            <h3>Write a new entry</h3>
+
+            <form id="journalForm">
+
+                <div class="reminder-input-group">
+                    <label for="journalTitle">Entry title</label>
+                    <input type="text" id="journalTitle"
+                        placeholder="Give your entry a title"
+                        maxlength="100" required>
+                </div>
+
+                <div class="reminder-input-group">
+                    <label for="journalContent">Your thoughts</label>
+                    <textarea id="journalContent"
+                        placeholder="Write about your day..."
+                        rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="primary-button"
+                    id="saveJournalButton">
+                    Save Journal Entry
+                </button>
+
+                <p id="journalMessage" role="status"
+                    aria-live="polite"></p>
+            </form>
+        </div>
+
+        <div class="journal-list-card">
+            <h3>My Saved Entries</h3>
+            <div id="journalList">
+                <p>Loading journal entries...</p>
+            </div>
+        </div>
+
+        <button type="button" id="closeJournalButton"
+            class="primary-button">
+            Back to Dashboard
+        </button>
+
+    </section>
+
+    <!-- SKINCARE & SELF-CARE -->
+    <section class="skincare-section" id="skincareSection" hidden>
+
+        <div class="section-heading">
+            <div>
+                <p class="section-eyebrow">A LITTLE TIME FOR YOURSELF</p>
+                <h2>Skincare & Self-Care 🌷</h2>
+                <p>Small acts of care can make every day feel special.</p>
+            </div>
+        </div>
+
+        <div class="skincare-welcome-card">
+            <span>🌸</span>
+            <h3>Take a moment for yourself!</h3>
+            <p>
+                There is no hurry. Enjoy your self-care routine
+                at your own pace.
+            </p>
+        </div>
+
+        <div class="skincare-routine-card">
+            <h3>☀️ Morning Skincare</h3>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Gently wash your face with a mild cleanser.
+            </label>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Apply a gentle moisturiser.
+            </label>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Apply sunscreen before going outdoors.
+            </label>
+        </div>
+
+        <div class="skincare-routine-card">
+            <h3>🌙 Evening Skincare</h3>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Gently clean your face.
+            </label>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Apply moisturiser if needed.
+            </label>
+        </div>
+
+        <div class="skincare-routine-card">
+            <h3>💧 Everyday Self-Care</h3>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Drink water regularly.
+            </label>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Keep your hands and nails clean.
+            </label>
+
+            <label>
+                <input type="checkbox" class="skincare-task">
+                Enjoy a little time doing something you love.
+            </label>
+        </div>
+
+        <div class="skincare-progress-card">
+            <h3>Your Daily Progress 🌼</h3>
+
+            <p id="skincareProgress" role="status" aria-live="polite">
+                You have completed 0 of 8 activities today.
+            </p>
+
+            <div class="skincare-progress-track">
+                <div id="skincareProgressBar"
+                    class="skincare-progress-fill"></div>
+            </div>
+        </div>
+
+        <button type="button" id="resetSkincareButton"
+            class="secondary-button">
+            ↻ Reset Today's Checklist
+        </button>
+
+        <button type="button" class="primary-button back-dashboard-button">
+            ← Back to Dashboard
+        </button>
+
+    </section>
+
+</main>
+
+<script type="module" src="js/patient/dashboard.js"></script>
+
+</body>
+</html>

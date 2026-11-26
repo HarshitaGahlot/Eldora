@@ -1,0 +1,1266 @@
+
+/* =========================================
+   ELDORA PATIENT DASHBOARD
+========================================= */
+
+.patient-dashboard {
+    margin: 0;
+    background: #F8F1E9;
+    color: #294B3E;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.patient-header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFCF7;
+    border-bottom: 1px solid #EDE3D8;
+    box-sizing: border-box;
+}
+
+.patient-logo {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #294B3E;
+    text-decoration: none;
+}
+
+.patient-logo span {
+    color: #E89561;
+}
+
+.patient-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    color: #66766F;
+    font-size: 15px;
+}
+
+.logout-button {
+    padding: 11px 24px;
+    background: transparent;
+    border: 1px solid #315F4D;
+    border-radius: 30px;
+    color: #315F4D;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.logout-button:hover {
+    background: #315F4D;
+    color: white;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.patient-main {
+    max-width: 1250px;
+    width: 86%;
+    margin: 0 auto;
+    padding: 55px 0;
+}
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.patient-welcome {
+    background: #E8EDE3;
+    border-radius: 28px;
+    padding: 48px 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.section-eyebrow {
+    color: #D88956;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.welcome-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.25;
+    margin: 0;
+    color: #294B3E;
+}
+
+.welcome-description {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #69766F;
+    margin-top: 17px;
+}
+
+.welcome-decoration {
+    width: 155px;
+    height: 155px;
+    min-width: 155px;
+    background: #D5E0D0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    margin-right: 35px;
+}
+
+/* =========================================
+   DAILY MESSAGE
+========================================= */
+
+.daily-message {
+    background: #FFFDF9;
+    border: 1px solid #EFE5DA;
+    border-radius: 20px;
+    padding: 23px 30px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 65px;
+}
+
+.daily-message-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    background: #F9E8CC;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.daily-message h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 500;
+    margin: 0 0 7px;
+}
+
+.daily-message p {
+    color: #758078;
+    font-size: 16px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* =========================================
+   FEATURE SECTION
+========================================= */
+
+.section-heading {
+    margin-bottom: 27px;
+}
+
+.section-heading .section-eyebrow {
+    margin-bottom: 9px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 0;
+    color: #294B3E;
+}
+
+/* =========================================
+   FEATURE GRID
+========================================= */
+
+.patient-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.patient-feature-card {
+    min-height: 260px;
+    padding: 30px;
+    border-radius: 22px;
+    border: 1px solid #EDE5DC;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+    box-sizing: border-box;
+}
+
+.patient-feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(48, 68, 55, 0.08);
+}
+
+.companion-card {
+    background: #EDF0E8;
+}
+
+.games-card {
+    background: #F8EDE0;
+}
+
+.routine-card {
+    background: #F0EAEF;
+}
+
+.reminders-card {
+    background: #E9EFF0;
+}
+
+.journal-card {
+    background: #F4EDE1;
+}
+
+.family-card {
+    background: #F3E9E4;
+}
+
+.feature-icon {
+    width: 57px;
+    height: 57px;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+    margin-bottom: 21px;
+}
+
+.patient-feature-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 500;
+    color: #294B3E;
+    margin: 0 0 11px;
+}
+
+.patient-feature-card p {
+    color: #68766F;
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0 0 22px;
+}
+
+.feature-button {
+    margin-top: auto;
+    padding: 11px 0;
+    border: none;
+    background: transparent;
+    color: #315F4D;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.feature-button:hover {
+    color: #D88956;
+    transform: translateX(3px);
+}
+
+/* =========================================
+   FOOTER MESSAGE
+========================================= */
+
+.patient-footer-message {
+    margin-top: 65px;
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #E9DED2;
+}
+
+.patient-footer-message span {
+    font-size: 28px;
+}
+
+.patient-footer-message p {
+    color: #788078;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   WELCOME HEADING FIX
+========================================= */
+
+.patient-welcome .welcome-content h1.welcome-title {
+    display: block !important;
+    width: 100%;
+    line-height: 1.4;
+    white-space: normal;
+}
+
+.patient-welcome .welcome-content h1.welcome-title span {
+    display: inline !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+}
+
+/* =========================================
+   REMINDERS SECTION
+========================================= */
+
+.reminders-section {
+    margin-top: 65px;
+    scroll-margin-top: 30px;
+}
+
+.reminders-section .section-heading {
+    margin-bottom: 25px;
+}
+
+.reminder-form-card,
+.reminder-list-card {
+    background: #FFFFFF;
+    border: 1px solid #EAE4DA;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(80, 70, 50, 0.04);
+}
+
+.reminder-form-card h3,
+.reminder-list-card h3 {
+    color: #354C40;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.reminder-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.reminder-input-group label {
+    color: #46584D;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.reminder-input-group input,
+.reminder-input-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #DEDCCF;
+    border-radius: 11px;
+    background: #FCFBF8;
+    color: #354C40;
+    font: inherit;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.reminder-input-group input:focus,
+.reminder-input-group textarea:focus {
+    border-color: #78947F;
+    box-shadow: 0 0 0 3px rgba(120, 148, 127, 0.12);
+}
+
+.reminder-input-group textarea {
+    resize: vertical;
+}
+
+#addReminderButton {
+    border: none;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+#reminderMessage {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #526F59;
+}
+
+.reminder-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 15px;
+    background: #F8F7F1;
+    border: 1px solid #ECEADF;
+    border-radius: 14px;
+}
+
+.reminder-item h4 {
+    color: #354C40;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.reminder-item p {
+    color: #747A70;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.reminder-item time {
+    color: #78947F;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.reminder-item.completed {
+    opacity: 0.65;
+}
+
+.reminder-item.completed h4 {
+    text-decoration: line-through;
+}
+
+.reminder-actions button {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 9px;
+    background: #E4EDE4;
+    color: #405B47;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.reminder-empty {
+    color: #85877F;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* =========================================
+   TALK TO ELDORA
+========================================= */
+
+.eldora-chat-section {
+    margin-top: 10px;
+}
+
+.eldora-chat-card {
+    background: #FFFCF7;
+    border: 1px solid #EAE4DA;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(80, 70, 50, 0.04);
+}
+
+.eldora-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #EEE7DC;
+    margin-bottom: 22px;
+}
+
+.eldora-chat-avatar {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    border-radius: 50%;
+    background: #E5EDE1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.eldora-chat-header h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 500;
+    color: #294B3E;
+    margin: 0 0 5px;
+}
+
+.eldora-chat-header p {
+    color: #788078;
+    font-size: 14px;
+    margin: 0;
+}
+
+.chat-messages {
+    min-height: 280px;
+    max-height: 430px;
+    overflow-y: auto;
+    padding: 20px;
+    background: #F8F6F0;
+    border-radius: 17px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    scroll-behavior: smooth;
+}
+
+.chat-bubble {
+    max-width: 78%;
+    width: fit-content;
+    padding: 15px 19px;
+    border-radius: 18px;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.eldora-bubble {
+    align-self: flex-start;
+    background: #E5EDE1;
+    color: #294B3E;
+    border-bottom-left-radius: 5px;
+}
+
+.user-bubble {
+    align-self: flex-end;
+    background: #315F4D;
+    color: #FFFFFF;
+    border-bottom-right-radius: 5px;
+}
+
+.chat-suggestions {
+    margin-top: 23px;
+}
+
+.chat-suggestions p {
+    color: #69766F;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.chat-suggestion-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chat-suggestion {
+    padding: 11px 17px;
+    background: #F1E9DE;
+    border: 1px solid #E5D9CA;
+    border-radius: 25px;
+    color: #405B47;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.chat-suggestion:hover {
+    background: #E2EBDD;
+    border-color: #A7B9A5;
+}
+
+.chat-input-form {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.chat-input-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 18px;
+    border: 1px solid #DEDCCF;
+    border-radius: 14px;
+    background: #FCFBF8;
+    color: #354C40;
+    font: inherit;
+    font-size: 16px;
+    outline: none;
+}
+
+.chat-input-form input:focus {
+    border-color: #78947F;
+    box-shadow: 0 0 0 3px rgba(120, 148, 127, 0.12);
+}
+
+.chat-input-form button {
+    padding: 13px 24px;
+    background: #315F4D;
+    border: none;
+    border-radius: 14px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.chat-input-form button:hover {
+    background: #294B3E;
+}
+
+.chat-voice-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 17px;
+}
+
+.voice-button {
+    padding: 12px 18px;
+    background: #E8EDE3;
+    border: 1px solid #D5E0D0;
+    border-radius: 12px;
+    color: #315F4D;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.voice-button:hover {
+    background: #DCE7D8;
+}
+
+#voiceMessage {
+    margin-top: 12px;
+    color: #788078;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   MEMORY GAMES MENU
+========================================= */
+
+.memory-games-section {
+    margin-top: 10px;
+}
+
+.memory-games-intro {
+    color: #69766F;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: -10px 0 25px;
+}
+
+.memory-games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.memory-game-card {
+    background: #FFFCF7;
+    border: 1px solid #EDE5DC;
+    border-radius: 21px;
+    padding: 27px;
+    min-height: 225px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.memory-game-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(48, 68, 55, 0.08);
+}
+
+.memory-game-card h3 {
+    color: #294B3E;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 15px 0 9px;
+}
+
+.memory-game-card p {
+    color: #69766F;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.game-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 17px;
+    background: #F5E8D8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+/* =========================================
+   INDIVIDUAL MEMORY GAMES
+========================================= */
+
+.individual-memory-game {
+    background: #FFFCF7;
+    border: 1px solid #EAE4DA;
+    border-radius: 23px;
+    padding: 32px;
+    margin-top: 25px;
+    box-shadow: 0 5px 20px rgba(80, 70, 50, 0.04);
+}
+
+.individual-memory-game h3 {
+    color: #294B3E;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 0 0 12px;
+}
+
+.individual-memory-game > p {
+    color: #69766F;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.game-score {
+    color: #526F59;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+/* =========================================
+   MATCH THE PAIRS GAME
+========================================= */
+
+.pairs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(60px, 100px));
+    justify-content: center;
+    gap: 13px;
+    margin: 28px auto;
+}
+
+.memory-pair-card {
+    aspect-ratio: 1;
+    min-height: 65px;
+    border: 2px solid #D9E3D4;
+    border-radius: 15px;
+    background: #E9EFE5;
+    color: #294B3E;
+    font-size: 32px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.memory-pair-card:hover {
+    background: #DDE8D8;
+    transform: scale(1.03);
+}
+
+.memory-pair-card.matched {
+    background: #F5E9D8;
+    border-color: #E7C9A7;
+    cursor: default;
+}
+
+.memory-pair-card:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+/* =========================================
+   SEQUENCE GAME
+========================================= */
+
+.sequence-display {
+    min-height: 100px;
+    background: #E8EDE3;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 25px 0;
+    color: #294B3E;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: 12px;
+    text-align: center;
+    padding: 15px;
+}
+
+.sequence-answer-area {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.sequence-answer-area input {
+    flex: 1;
+    min-width: 160px;
+    padding: 14px;
+    border: 1px solid #DEDCCF;
+    border-radius: 12px;
+    background: #FCFBF8;
+    color: #354C40;
+    font: inherit;
+    font-size: 17px;
+}
+
+/* =========================================
+   EVERYDAY OBJECTS QUIZ
+========================================= */
+
+.object-question {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.object-emoji {
+    width: 125px;
+    height: 125px;
+    margin: 0 auto 20px;
+    background: #F5EBDD;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 68px;
+}
+
+.object-question h4 {
+    color: #294B3E;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.object-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-top: 22px;
+}
+
+.object-option-button {
+    min-height: 58px;
+    padding: 13px;
+    border: 1px solid #D9E3D4;
+    border-radius: 13px;
+    background: #EAF0E7;
+    color: #315F4D;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.object-option-button:hover {
+    background: #DCE8D8;
+}
+
+.object-option-button.correct {
+    background: #DCEBDD;
+    border-color: #8EAD91;
+    color: #315F4D;
+}
+
+.object-option-button.incorrect {
+    background: #F6E5DF;
+    border-color: #D9A99B;
+    color: #8A493A;
+}
+
+.object-option-button:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+/* =========================================
+   GAME MESSAGES AND BUTTONS
+========================================= */
+
+.game-message {
+    min-height: 25px;
+    margin: 18px 0;
+    color: #526F59;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.game-primary-button,
+.secondary-button,
+.back-games-button,
+.back-dashboard-button {
+    padding: 13px 21px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.game-primary-button {
+    background: #315F4D;
+    border: 1px solid #315F4D;
+    color: white;
+}
+
+.game-primary-button:hover {
+    background: #294B3E;
+}
+
+.secondary-button {
+    background: #E8EDE3;
+    border: 1px solid #D5E0D0;
+    color: #315F4D;
+}
+
+.secondary-button:hover {
+    background: #DCE7D8;
+}
+
+.back-games-button,
+.back-dashboard-button {
+    background: transparent;
+    border: 1px solid #B9C9B8;
+    color: #315F4D;
+    margin-bottom: 22px;
+}
+
+.back-games-button:hover,
+.back-dashboard-button:hover {
+    background: #E8EDE3;
+}
+
+/* =========================================
+   JOURNAL AND OTHER SECTIONS
+========================================= */
+
+#journalSection,
+#routineSection,
+#companionSection,
+#gamesSection {
+    scroll-margin-top: 25px;
+}
+
+#journalSection,
+#routineSection {
+    margin-top: 10px;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #D88956;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .patient-feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .memory-games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-decoration {
+        margin-right: 0;
+    }
+
+    .patient-main {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .patient-header {
+        padding: 18px 5%;
+    }
+
+    .patient-logo {
+        font-size: 27px;
+    }
+
+    .patient-header-actions {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .logout-button {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+
+    .patient-main {
+        width: 90%;
+        padding: 30px 0;
+    }
+
+    .patient-welcome {
+        padding: 32px 25px;
+    }
+
+    .welcome-decoration {
+        display: none;
+    }
+
+    .welcome-content h1 {
+        font-size: 34px;
+    }
+
+    .welcome-description {
+        font-size: 17px;
+    }
+
+    .daily-message {
+        padding: 20px;
+        margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .patient-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .patient-feature-card {
+        min-height: 235px;
+    }
+
+    .reminder-form-card,
+    .reminder-list-card {
+        padding: 20px;
+    }
+
+    .reminder-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    /* Talk to Eldora */
+
+    .eldora-chat-card {
+        padding: 18px;
+    }
+
+    .chat-messages {
+        min-height: 250px;
+        padding: 14px;
+    }
+
+    .chat-bubble {
+        max-width: 90%;
+        font-size: 15px;
+    }
+
+    .chat-input-form {
+        flex-direction: column;
+    }
+
+    .chat-input-form input,
+    .chat-input-form button {
+        width: 100%;
+        box-sizing: border-box;
+        min-height: 48px;
+    }
+
+    .chat-suggestion-buttons {
+        gap: 8px;
+    }
+
+    .chat-suggestion {
+        font-size: 13px;
+    }
+
+    /* Memory games */
+
+    .memory-games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .memory-game-card {
+        min-height: 190px;
+    }
+
+    .individual-memory-game {
+        padding: 20px;
+    }
+
+    .pairs-grid {
+        grid-template-columns: repeat(4, minmax(48px, 1fr));
+        gap: 8px;
+    }
+
+    .memory-pair-card {
+        min-height: 55px;
+        font-size: 25px;
+    }
+
+    .object-options {
+        grid-template-columns: 1fr;
+    }
+
+    .sequence-answer-area {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sequence-answer-area input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .game-primary-button,
+    .secondary-button,
+    .back-games-button,
+    .back-dashboard-button {
+        min-height: 46px;
+    }
+}
+
+/* =====================================
+   SKINCARE & SELF-CARE
+===================================== */
+
+.skincare-card {
+    background: #f8eee9;
+}
+
+.skincare-section {
+    padding-bottom: 40px;
+}
+
+.skincare-welcome-card {
+    background: #f8eee9;
+    border-radius: 18px;
+    padding: 28px;
+    margin: 24px 0;
+    text-align: center;
+}
+
+.skincare-welcome-card span {
+    font-size: 42px;
+}
+
+.skincare-welcome-card h3 {
+    margin: 12px 0;
+}
+
+.skincare-welcome-card p {
+    line-height: 1.7;
+}
+
+.skincare-routine-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 20px 0;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.skincare-routine-card h3 {
+    margin-bottom: 20px;
+}
+
+.skincare-routine-card label {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee7df;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.skincare-routine-card label:last-child {
+    border-bottom: none;
+}
+
+.skincare-routine-card input[type="checkbox"] {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    accent-color: #78917a;
+    cursor: pointer;
+}
+
+.skincare-progress-card {
+    background: #edf3ec;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 24px 0;
+}
+
+.skincare-progress-track {
+    height: 12px;
+    background: #d8e3d6;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 16px;
+}
+
+.skincare-progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #78917a;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+#skincareProgress {
+    line-height: 1.6;
+}
+
+.skincare-section > button {
+    margin-top: 15px;
+    margin-right: 10px;
+}
